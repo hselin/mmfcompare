@@ -1,5 +1,5 @@
 {
-    "lastUpdated": "2026-11-07T14:31:01.235439",
+    "lastUpdated": "2026-12-03T09:34:08.136067",
     "funds": {
         "AABXX": {
             "symbol": "AABXX",
@@ -1357,17 +1357,17 @@
             "symbol": "SGAXX",
             "name": "Saratoga U.S. Government Money Market Portfolio Class A",
             "category": "Government",
-            "yield": "1.74%",
+            "yield": "1.66%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "SGMXX": {
             "symbol": "SGMXX",
             "name": "Saratoga U.S. Government Money Market Portfolio Class I",
             "category": "Government",
-            "yield": "2.13%",
+            "yield": "2.06%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "SGPXX": {
             "symbol": "SGPXX",
@@ -1461,9 +1461,9 @@
             "symbol": "SZCXX",
             "name": "Saratoga U.S. Government Money Market Portfolio Class C",
             "category": "Government",
-            "yield": "1.14%",
+            "yield": "1.06%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TAMXX": {
             "symbol": "TAMXX",
