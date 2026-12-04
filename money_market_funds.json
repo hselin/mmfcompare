@@ -1,5 +1,5 @@
 {
-    "lastUpdated": "2026-12-03T09:34:08.136067",
+    "lastUpdated": "2026-12-04T16:31:37.241182",
     "funds": {
         "AABXX": {
             "symbol": "AABXX",
@@ -13,9 +13,9 @@
             "symbol": "AAOXX",
             "name": "American Beacon U.S. Government Money Market Select Fund - U.S. Government Money Market Select Fund",
             "category": "Government",
-            "yield": "3.85%",
+            "yield": "3.90%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "ACAXX": {
             "symbol": "ACAXX",
@@ -589,9 +589,9 @@
             "symbol": "FLPXX",
             "name": "Meeder Government Money Market Fund - Class E",
             "category": "Government",
-            "yield": "3.81%",
+            "yield": "3.86%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "FMFXX": {
             "symbol": "FMFXX",
@@ -829,25 +829,25 @@
             "symbol": "GABXX",
             "name": "Gabelli U.S Treasury Money Market Fund - 1I",
             "category": "Government",
-            "yield": "3.90%",
+            "yield": "3.99%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GBAXX": {
             "symbol": "GBAXX",
             "name": "Gabelli U.S Treasury Money Market Fund - Z",
             "category": "Government",
-            "yield": "3.90%",
+            "yield": "3.99%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GBCXX": {
             "symbol": "GBCXX",
             "name": "Gabelli U.S Treasury Money Market Fund - C",
             "category": "Government",
-            "yield": "3.90%",
+            "yield": "3.99%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GFAXX": {
             "symbol": "GFAXX",
@@ -877,9 +877,9 @@
             "symbol": "GMIXX",
             "name": "Nationwide Government Money Market Fund - Class R6",
             "category": "Government",
-            "yield": "3.58%",
+            "yield": "3.62%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GMMXX": {
             "symbol": "GMMXX",
@@ -1045,25 +1045,25 @@
             "symbol": "IPLXX",
             "name": "Voya Government Liquid Assets Portfolio - 5",
             "category": "Government",
-            "yield": "3.87%",
+            "yield": "3.79%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "ISPXX": {
             "symbol": "ISPXX",
             "name": "Voya Government Liquid Assets Portfolio - 2",
             "category": "Government",
-            "yield": "3.62%",
+            "yield": "3.54%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "ITLXX": {
             "symbol": "ITLXX",
             "name": "Voya Government Liquid Assets Portfolio - 1",
             "category": "Government",
-            "yield": "3.47%",
+            "yield": "3.39%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "ITVXX": {
             "symbol": "ITVXX",
@@ -1085,9 +1085,9 @@
             "symbol": "IVMXX",
             "name": "Voya Government Money Market Portfolio - 5",
             "category": "Government",
-            "yield": "3.73%",
+            "yield": "3.66%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "JAAXX": {
             "symbol": "JAAXX",
@@ -1149,9 +1149,9 @@
             "symbol": "MIFXX",
             "name": "Nationwide Government Money Market Fund - Investor",
             "category": "Government",
-            "yield": "3.48%",
+            "yield": "3.52%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "MJPXX": {
             "symbol": "MJPXX",
@@ -1213,9 +1213,9 @@
             "symbol": "NWSXX",
             "name": "Nationwide Government Money Market Fund - Service Class",
             "category": "Government",
-            "yield": "3.28%",
+            "yield": "3.32%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "NWTXX": {
             "symbol": "NWTXX",
@@ -1229,33 +1229,33 @@
             "symbol": "PBHXX",
             "name": "Payden Cash Reserves Money Market Fund - TF",
             "category": "Government",
-            "yield": "3.71%",
+            "yield": "3.78%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "PCSXX": {
             "symbol": "PCSXX",
             "name": "Money Market Fund - Class A shares",
             "category": "Prime",
-            "yield": "3.64%",
+            "yield": "3.65%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "PGVXX": {
             "symbol": "PGVXX",
             "name": "Government Money Market Fund - Institutional shares",
             "category": "Government",
-            "yield": "3.76%",
+            "yield": "3.86%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "PGWXX": {
             "symbol": "PGWXX",
             "name": "Government Money Market Fund - R-6 shares",
             "category": "Government",
-            "yield": "3.81%",
+            "yield": "3.91%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "PISXX": {
             "symbol": "PISXX",
@@ -1285,9 +1285,9 @@
             "symbol": "PMJXX",
             "name": "Money Market Fund - Class J shares",
             "category": "Prime",
-            "yield": "3.60%",
+            "yield": "3.69%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "PRVXX": {
             "symbol": "PRVXX",
@@ -1301,17 +1301,17 @@
             "symbol": "RGMXX",
             "name": "RBC BlueBay U.S. Government Money Market Fund - A",
             "category": "Government",
-            "yield": "3.73%",
+            "yield": "3.79%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "RPGXX": {
             "symbol": "RPGXX",
             "name": "Davis Government Money Market Fund - Class A",
             "category": "Government",
-            "yield": "3.42%",
+            "yield": "3.44%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "RRAXX": {
             "symbol": "RRAXX",
@@ -1485,9 +1485,9 @@
             "symbol": "TCIXX",
             "name": "Nuveen Money Market Fund - Class R6",
             "category": "Government",
-            "yield": "3.88%",
+            "yield": "3.94%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TCRXX": {
             "symbol": "TCRXX",
@@ -1557,33 +1557,33 @@
             "symbol": "TIEXX",
             "name": "Nuveen Money Market Fund - Retirement",
             "category": "Government",
-            "yield": "3.63%",
+            "yield": "3.69%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TIMXX": {
             "symbol": "TIMXX",
             "name": "RBC BlueBay U.S. Government Money Market Fund - Institutional Class 2",
             "category": "Government",
-            "yield": "3.69%",
+            "yield": "3.75%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TIRXX": {
             "symbol": "TIRXX",
             "name": "Nuveen Money Market Fund - Class A",
             "category": "Government",
-            "yield": "3.55%",
+            "yield": "3.60%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TLMXX": {
             "symbol": "TLMXX",
             "name": "Nuveen Life Money Market Fund",
             "category": "Government",
-            "yield": "3.85%",
+            "yield": "3.92%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TMCXX": {
             "symbol": "TMCXX",
@@ -1597,17 +1597,17 @@
             "symbol": "TMHXX",
             "name": "Nuveen Money Market Fund - Class I",
             "category": "Government",
-            "yield": "3.87%",
+            "yield": "3.92%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TPPXX": {
             "symbol": "TPPXX",
             "name": "Nuveen Money Market Fund - Premier",
             "category": "Government",
-            "yield": "3.73%",
+            "yield": "3.79%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TSTXX": {
             "symbol": "TSTXX",
@@ -1661,17 +1661,17 @@
             "symbol": "TUGXX",
             "name": "RBC BlueBay U.S. Government Money Market Fund - Institutional Class 1",
             "category": "Government",
-            "yield": "3.83%",
+            "yield": "3.88%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TUIXX": {
             "symbol": "TUIXX",
             "name": "RBC BlueBay U.S. Government Money Market Fund - Investor",
             "category": "Government",
-            "yield": "2.97%",
+            "yield": "3.02%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "UATXX": {
             "symbol": "UATXX",
@@ -1757,25 +1757,25 @@
             "symbol": "VYAXX",
             "name": "Voya Government Money Market Fund - 1",
             "category": "Government",
-            "yield": "3.85%",
+            "yield": "3.69%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "VYBXX": {
             "symbol": "VYBXX",
             "name": "Voya Government Money Market Fund - 4",
             "category": "Government",
-            "yield": "2.85%",
+            "yield": "2.69%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "VYCXX": {
             "symbol": "VYCXX",
             "name": "Voya Government Money Market Fund - 5",
             "category": "Government",
-            "yield": "3.85%",
+            "yield": "3.69%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "VYFXX": {
             "symbol": "VYFXX",
@@ -1789,17 +1789,17 @@
             "symbol": "VYGXX",
             "name": "Voya Government Money Market Fund - 13",
             "category": "Government",
-            "yield": "3.85%",
+            "yield": "3.69%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "VYHXX": {
             "symbol": "VYHXX",
             "name": "Voya Government Money Market Fund - 11",
             "category": "Government",
-            "yield": "3.85%",
+            "yield": "3.69%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "WAAXX": {
             "symbol": "WAAXX",
