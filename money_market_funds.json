@@ -1,13 +1,13 @@
 {
-    "lastUpdated": "2026-12-04T16:31:37.241182",
+    "lastUpdated": "2026-12-05T16:42:47.690136",
     "funds": {
         "AABXX": {
             "symbol": "AABXX",
             "name": "SDIT GOVERNMENT - SWEEP CLASS",
             "category": "Government",
-            "yield": "3.58%",
+            "yield": "3.61%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "AAOXX": {
             "symbol": "AAOXX",
@@ -21,9 +21,9 @@
             "symbol": "ACAXX",
             "name": "Prime Money Market Fund - Class A",
             "category": "Prime",
-            "yield": "3.33%",
+            "yield": "3.38%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "ACDXX": {
             "symbol": "ACDXX",
@@ -61,17 +61,17 @@
             "symbol": "AGHXX",
             "name": "U.S. Government Money Market Fund - Class C",
             "category": "Government",
-            "yield": "2.76%",
+            "yield": "2.81%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "AGQXX": {
             "symbol": "AGQXX",
             "name": "U.S. Government Money Market Fund - Class A",
             "category": "Government",
-            "yield": "3.26%",
+            "yield": "3.32%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "AJTXX": {
             "symbol": "AJTXX",
@@ -85,9 +85,9 @@
             "symbol": "ARCXX",
             "name": "Prime Money Market Fund - Class C",
             "category": "Prime",
-            "yield": "2.84%",
+            "yield": "2.89%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BBSXX": {
             "symbol": "BBSXX",
@@ -101,121 +101,121 @@
             "symbol": "BCHXX",
             "name": "T-FUND - Capital",
             "category": "Government",
-            "yield": "3.78%",
+            "yield": "3.83%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BCTXX": {
             "symbol": "BCTXX",
             "name": "California Tax-Free Money Market Fund - Investor Class",
             "category": "Single State",
-            "yield": "1.72%",
+            "yield": "1.88%",
             "isTaxFree": true,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BFBXX": {
             "symbol": "BFBXX",
             "name": "FEDFUND - Select",
             "category": "Government",
-            "yield": "2.99%",
+            "yield": "3.02%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BFCXX": {
             "symbol": "BFCXX",
             "name": "FEDFUND - Capital",
             "category": "Government",
-            "yield": "3.77%",
+            "yield": "3.80%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BFRXX": {
             "symbol": "BFRXX",
             "name": "FEDFUND - Cash Reserve",
             "category": "Government",
-            "yield": "3.42%",
+            "yield": "3.45%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BITXX": {
             "symbol": "BITXX",
             "name": "TREASURY TRUST FUND - Administration",
             "category": "Government",
-            "yield": "3.78%",
+            "yield": "3.82%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BLFXX": {
             "symbol": "BLFXX",
             "name": "FEDFUND - Administration",
             "category": "Government",
-            "yield": "3.72%",
+            "yield": "3.75%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BNTXX": {
             "symbol": "BNTXX",
             "name": "Tax-Free Money Market Fund - Investor Class",
             "category": "Other Tax Exempt",
-            "yield": "1.94%",
+            "yield": "2.12%",
             "isTaxFree": true,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BPRXX": {
             "symbol": "BPRXX",
             "name": "Prime Money Market Fund - Investor Class",
             "category": "Prime",
-            "yield": "3.58%",
+            "yield": "3.63%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BPTXX": {
             "symbol": "BPTXX",
             "name": "T-FUND - Cash Management",
             "category": "Government",
-            "yield": "3.34%",
+            "yield": "3.38%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BRPXX": {
             "symbol": "BRPXX",
             "name": "FEDFUND - Private Client",
             "category": "Government",
-            "yield": "3.31%",
+            "yield": "3.34%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BTAXX": {
             "symbol": "BTAXX",
             "name": "T-FUND - Administration",
             "category": "Government",
-            "yield": "3.73%",
+            "yield": "3.78%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BTCXX": {
             "symbol": "BTCXX",
             "name": "TREASURY TRUST FUND - Cash Management",
             "category": "Government",
-            "yield": "3.35%",
+            "yield": "3.42%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BUCXX": {
             "symbol": "BUCXX",
             "name": "TREASURY TRUST FUND - Capital",
             "category": "Government",
-            "yield": "3.80%",
+            "yield": "3.87%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "BUPXX": {
             "symbol": "BUPXX",
             "name": "FEDFUND - Premier",
             "category": "Government",
-            "yield": "3.82%",
+            "yield": "3.85%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "CACXX": {
             "symbol": "CACXX",
@@ -261,17 +261,17 @@
             "symbol": "CEAXX",
             "name": "BNY Dreyfus Institutional Preferred Treasury Securities Money Market Fund -CLASS A",
             "category": "Government",
-            "yield": "3.86%",
+            "yield": "3.95%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "CEIXX": {
             "symbol": "CEIXX",
             "name": "BNY Dreyfus Institutional Preferred Treasury Securities Money Market Fund -CLASS I",
             "category": "Government",
-            "yield": "3.91%",
+            "yield": "4.00%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "CIIXX": {
             "symbol": "CIIXX",
@@ -285,241 +285,241 @@
             "symbol": "CPFXX",
             "name": "Capital Preservation Fund - Investor Class",
             "category": "Government",
-            "yield": "3.47%",
+            "yield": "3.59%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DAGXX": {
             "symbol": "DAGXX",
             "name": "BNY Dreyfus Government Cash Management -CLASS C",
             "category": "Government",
-            "yield": "3.71%",
+            "yield": "3.75%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DAPXX": {
             "symbol": "DAPXX",
             "name": "BNY Dreyfus Government Securities Cash Management -CLASS C",
             "category": "Government",
-            "yield": "3.67%",
+            "yield": "3.76%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DARXX": {
             "symbol": "DARXX",
             "name": "BNY Dreyfus Treasury Securities Cash Management -CLASS C",
             "category": "Government",
-            "yield": "3.73%",
+            "yield": "3.81%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DBFXX": {
             "symbol": "DBFXX",
             "name": "BNY Dreyfus Government Cash Management -CLASS I",
             "category": "Government",
-            "yield": "3.51%",
+            "yield": "3.55%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DBLXX": {
             "symbol": "DBLXX",
             "name": "BNY Dreyfus Government Cash Management -CLASS O",
             "category": "Government",
-            "yield": "3.81%",
+            "yield": "3.85%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DGCXX": {
             "symbol": "DGCXX",
             "name": "BNY Dreyfus Government Cash Management -CLASS A",
             "category": "Government",
-            "yield": "3.81%",
+            "yield": "3.85%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DGPXX": {
             "symbol": "DGPXX",
             "name": "BNY Dreyfus Government Securities Cash Management -CLASS R",
             "category": "Government",
-            "yield": "3.37%",
+            "yield": "3.46%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DGQXX": {
             "symbol": "DGQXX",
             "name": "BNY Dreyfus Government Cash Management -CLASS W",
             "category": "Government",
-            "yield": "3.56%",
+            "yield": "3.60%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DGUXX": {
             "symbol": "DGUXX",
             "name": "BNY Dreyfus Government Cash Management -CLASS E",
             "category": "Government",
-            "yield": "3.01%",
+            "yield": "3.05%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DGVXX": {
             "symbol": "DGVXX",
             "name": "BNY Dreyfus Government Cash Management -CLASS B",
             "category": "Government",
-            "yield": "3.56%",
+            "yield": "3.60%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DHLXX": {
             "symbol": "DHLXX",
             "name": "BNY Dreyfus Institutional Preferred Treasury Obligations -CLASS B",
             "category": "Government",
-            "yield": "3.83%",
+            "yield": "3.88%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DIPXX": {
             "symbol": "DIPXX",
             "name": "BNY Dreyfus Government Securities Cash Management -CLASS A",
             "category": "Government",
-            "yield": "3.77%",
+            "yield": "3.86%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DIRXX": {
             "symbol": "DIRXX",
             "name": "BNY Dreyfus Treasury Securities Cash Management -CLASS A",
             "category": "Government",
-            "yield": "3.84%",
+            "yield": "3.91%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DNSXX": {
             "symbol": "DNSXX",
             "name": "BNY Dreyfus Institutional Preferred Treasury Obligations -CLASS A",
             "category": "Government",
-            "yield": "3.88%",
+            "yield": "3.93%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DPGXX": {
             "symbol": "DPGXX",
             "name": "BNY Dreyfus Government Cash Management -CLASS R",
             "category": "Government",
-            "yield": "3.41%",
+            "yield": "3.45%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DPRXX": {
             "symbol": "DPRXX",
             "name": "BNY Dreyfus Treasury Securities Cash Management -CLASS R",
             "category": "Government",
-            "yield": "3.44%",
+            "yield": "3.51%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DSHXX": {
             "symbol": "DSHXX",
             "name": "BNY Dreyfus Institutional Preferred Government Money Market -CLASS B",
             "category": "Government",
-            "yield": "3.83%",
+            "yield": "3.88%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DSVXX": {
             "symbol": "DSVXX",
             "name": "BNY Dreyfus Institutional Preferred Government Money Market -CLASS A",
             "category": "Government",
-            "yield": "3.88%",
+            "yield": "3.93%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DTAXX": {
             "symbol": "DTAXX",
             "name": "BNY Dreyfus Treasury Obligations Cash Management -CLASS C",
             "category": "Government",
-            "yield": "3.71%",
+            "yield": "3.76%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DTHXX": {
             "symbol": "DTHXX",
             "name": "BNY Dreyfus Treasury Securities Cash Management -CLASS E",
             "category": "Government",
-            "yield": "3.04%",
+            "yield": "3.11%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DTJXX": {
             "symbol": "DTJXX",
             "name": "BNY Dreyfus Treasury Securities Cash Management -CLASS W",
             "category": "Government",
-            "yield": "3.57%",
+            "yield": "3.65%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DTKXX": {
             "symbol": "DTKXX",
             "name": "BNY Dreyfus Treasury Obligations Cash Management -CLASS W",
             "category": "Government",
-            "yield": "3.56%",
+            "yield": "3.61%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DTLXX": {
             "symbol": "DTLXX",
             "name": "BNY Dreyfus Treasury; Agency Liquidity Money Market Fund",
             "category": "Government",
-            "yield": "3.88%",
+            "yield": "3.90%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DTNXX": {
             "symbol": "DTNXX",
             "name": "BNY Dreyfus Treasury Obligations Cash Management -CLASS E",
             "category": "Government",
-            "yield": "3.02%",
+            "yield": "3.06%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DTPXX": {
             "symbol": "DTPXX",
             "name": "BNY Dreyfus Treasury Obligations Cash Management -CLASS R",
             "category": "Government",
-            "yield": "3.42%",
+            "yield": "3.46%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DTRXX": {
             "symbol": "DTRXX",
             "name": "BNY Dreyfus Treasury Obligations Cash Management -CLASS A",
             "category": "Government",
-            "yield": "3.82%",
+            "yield": "3.86%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DTVXX": {
             "symbol": "DTVXX",
             "name": "BNY Dreyfus Treasury Obligations Cash Management -CLASS B",
             "category": "Government",
-            "yield": "3.57%",
+            "yield": "3.61%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DVPXX": {
             "symbol": "DVPXX",
             "name": "BNY Dreyfus Government Securities Cash Management -CLASS B",
             "category": "Government",
-            "yield": "3.52%",
+            "yield": "3.61%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "DVRXX": {
             "symbol": "DVRXX",
             "name": "BNY Dreyfus Treasury Securities Cash Management -CLASS B",
             "category": "Government",
-            "yield": "3.59%",
+            "yield": "3.66%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "EJUXX": {
             "symbol": "EJUXX",
@@ -597,9 +597,9 @@
             "symbol": "FMFXX",
             "name": "Franklin U.S. Government Money Fund - Class A",
             "category": "Government",
-            "yield": "3.46%",
+            "yield": "3.52%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "FNKXX": {
             "symbol": "FNKXX",
@@ -613,9 +613,9 @@
             "symbol": "FOBXX",
             "name": "Franklin OnChain U.S. Government Money Fund",
             "category": "Government",
-            "yield": "3.80%",
+            "yield": "3.87%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "FODXX": {
             "symbol": "FODXX",
@@ -709,17 +709,17 @@
             "symbol": "FRQXX",
             "name": "Franklin U.S. Government Money Fund - Class R",
             "category": "Government",
-            "yield": "2.96%",
+            "yield": "3.02%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "FRRXX": {
             "symbol": "FRRXX",
             "name": "Franklin U.S. Government Money Fund - Class R6",
             "category": "Government",
-            "yield": "3.51%",
+            "yield": "3.56%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "FRSXX": {
             "symbol": "FRSXX",
@@ -781,9 +781,9 @@
             "symbol": "FTQXX",
             "name": "Franklin U.S. Government Money Fund - Class C",
             "category": "Government",
-            "yield": "2.81%",
+            "yield": "2.87%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "FTYXX": {
             "symbol": "FTYXX",
@@ -853,25 +853,25 @@
             "symbol": "GFAXX",
             "name": "SDIT GOVERNMENT - CLASS CAA",
             "category": "Government",
-            "yield": "3.58%",
+            "yield": "3.62%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GMBXX": {
             "symbol": "GMBXX",
             "name": "BNY Dreyfus Money Market Fund -CLASS B",
             "category": "Prime",
-            "yield": "3.12%",
+            "yield": "3.17%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GMGXX": {
             "symbol": "GMGXX",
             "name": "BNY Dreyfus Money Market Fund -CLASS G",
             "category": "Prime",
-            "yield": "3.92%",
+            "yield": "3.97%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GMIXX": {
             "symbol": "GMIXX",
@@ -885,25 +885,25 @@
             "symbol": "GMMXX",
             "name": "BNY Dreyfus Money Market Fund -CLASS A",
             "category": "Prime",
-            "yield": "3.67%",
+            "yield": "3.72%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GMYXX": {
             "symbol": "GMYXX",
             "name": "MONEY MARKET FUND - Institutional Class",
             "category": "Government",
-            "yield": "3.84%",
+            "yield": "3.88%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GMZXX": {
             "symbol": "GMZXX",
             "name": "MONEY MARKET FUND - Investor Class",
             "category": "Government",
-            "yield": "3.57%",
+            "yield": "3.61%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "GRAXX": {
             "symbol": "GRAXX",
@@ -965,9 +965,9 @@
             "symbol": "IATXX",
             "name": "Transamerica Government Money Market - Class A",
             "category": "Government",
-            "yield": "3.24%",
+            "yield": "3.32%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "ICGXX": {
             "symbol": "ICGXX",
@@ -997,9 +997,9 @@
             "symbol": "IMLXX",
             "name": "Transamerica Government Money Market - Class C",
             "category": "Government",
-            "yield": "2.94%",
+            "yield": "2.60%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "INBXX": {
             "symbol": "INBXX",
@@ -1141,9 +1141,9 @@
             "symbol": "MCSXX",
             "name": "MUNICASH - Institutional",
             "category": "Other Tax Exempt",
-            "yield": "1.96%",
+            "yield": "2.24%",
             "isTaxFree": true,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "MIFXX": {
             "symbol": "MIFXX",
@@ -1173,33 +1173,33 @@
             "symbol": "MMFXX",
             "name": "Popular U.S. Government Money Market Fund, LLC - Class I Institutional Withholding Shares",
             "category": "Government",
-            "yield": "3.29%",
+            "yield": "3.32%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "MMGXX": {
             "symbol": "MMGXX",
             "name": "Popular U.S. Government Money Market Fund, LLC - Class I Institutional Non-Withholding Shares",
             "category": "Government",
-            "yield": "3.41%",
+            "yield": "3.44%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "MMTXX": {
             "symbol": "MMTXX",
             "name": "Popular U.S. Government Money Market Fund, LLC - Class A Non-Withholding Shares",
             "category": "Government",
-            "yield": "3.39%",
+            "yield": "3.42%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "MMYXX": {
             "symbol": "MMYXX",
             "name": "Popular U.S. Government Money Market Fund, LLC - Class A Withholding Shares",
             "category": "Government",
-            "yield": "3.39%",
+            "yield": "3.42%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "NOSXX": {
             "symbol": "NOSXX",
@@ -1333,9 +1333,9 @@
             "symbol": "SCPXX",
             "name": "SDIT TREASURY II FUND - CLASS F",
             "category": "Government",
-            "yield": "3.81%",
+            "yield": "3.85%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "SCTXX": {
             "symbol": "SCTXX",
@@ -1349,9 +1349,9 @@
             "symbol": "SEOXX",
             "name": "SDIT GOVERNMENT - Institutional",
             "category": "Government",
-            "yield": "3.73%",
+            "yield": "3.76%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "SGAXX": {
             "symbol": "SGAXX",
@@ -1397,9 +1397,9 @@
             "symbol": "SPKXX",
             "name": "BNY Dreyfus Government Cash Management -CLASS S",
             "category": "Government",
-            "yield": "3.81%",
+            "yield": "3.85%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "SPRXX": {
             "symbol": "SPRXX",
@@ -1469,17 +1469,17 @@
             "symbol": "TAMXX",
             "name": "Transamerica Government Money Market - Class I",
             "category": "Government",
-            "yield": "3.58%",
+            "yield": "3.67%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TCGXX": {
             "symbol": "TCGXX",
             "name": "SDIT GOVERNMENT II - CLASS F",
             "category": "Government",
-            "yield": "3.76%",
+            "yield": "3.79%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TCIXX": {
             "symbol": "TCIXX",
@@ -1493,9 +1493,9 @@
             "symbol": "TCRXX",
             "name": "U.S. Government Money Market Fund - Investor Class",
             "category": "Government",
-            "yield": "3.51%",
+            "yield": "3.57%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TCSXX": {
             "symbol": "TCSXX",
@@ -1509,49 +1509,49 @@
             "symbol": "TDDXX",
             "name": "FEDFUND - Dollar",
             "category": "Government",
-            "yield": "3.57%",
+            "yield": "3.60%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TFDXX": {
             "symbol": "TFDXX",
             "name": "FEDFUND - Institutional",
             "category": "Government",
-            "yield": "3.82%",
+            "yield": "3.85%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TFEXX": {
             "symbol": "TFEXX",
             "name": "T-FUND - Dollar",
             "category": "Government",
-            "yield": "3.58%",
+            "yield": "3.63%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TFGXX": {
             "symbol": "TFGXX",
             "name": "Transamerica Government Money Market - Class R4",
             "category": "Government",
-            "yield": "3.46%",
+            "yield": "3.53%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TGRXX": {
             "symbol": "TGRXX",
             "name": "Transamerica Government Money Market - Class R2",
             "category": "Government",
-            "yield": "3.27%",
+            "yield": "3.35%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TGTXX": {
             "symbol": "TGTXX",
             "name": "Transamerica Government Money Market - Class I3",
             "category": "Government",
-            "yield": "3.94%",
+            "yield": "3.67%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TIEXX": {
             "symbol": "TIEXX",
@@ -1589,9 +1589,9 @@
             "symbol": "TMCXX",
             "name": "TEMPCASH - Institutional",
             "category": "Prime",
-            "yield": "3.96%",
+            "yield": "3.98%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TMHXX": {
             "symbol": "TMHXX",
@@ -1613,17 +1613,17 @@
             "symbol": "TSTXX",
             "name": "T-FUND - Institutional",
             "category": "Government",
-            "yield": "3.83%",
+            "yield": "3.88%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TTDXX": {
             "symbol": "TTDXX",
             "name": "TREASURY TRUST FUND - Dollar",
             "category": "Government",
-            "yield": "3.60%",
+            "yield": "3.67%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TTIXX": {
             "symbol": "TTIXX",
@@ -1653,9 +1653,9 @@
             "symbol": "TTTXX",
             "name": "TREASURY TRUST FUND - Institutional",
             "category": "Government",
-            "yield": "3.85%",
+            "yield": "3.92%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "TUGXX": {
             "symbol": "TUGXX",
@@ -1677,9 +1677,9 @@
             "symbol": "UATXX",
             "name": "Victory Treasury Money Market Trust",
             "category": "Government",
-            "yield": "3.66%",
+            "yield": "3.65%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "UPRXX": {
             "symbol": "UPRXX",
@@ -1693,17 +1693,17 @@
             "symbol": "USAXX",
             "name": "Victory Money Market Fund",
             "category": "Prime",
-            "yield": "3.58%",
+            "yield": "3.55%",
             "isTaxFree": false,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "USEXX": {
             "symbol": "USEXX",
             "name": "Victory Tax Exempt Money Market Fund",
             "category": "Other Tax Exempt",
-            "yield": "1.67%",
+            "yield": "1.93%",
             "isTaxFree": true,
-            "yieldDate": "2026-10-30"
+            "yieldDate": "2026-11-30"
         },
         "UTSXX": {
             "symbol": "UTSXX",
